@@ -1,0 +1,33 @@
+﻿@model IEnumerable<dynamic>
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!-- Custom CSS -->
+<style>
+    .dashboard-header {
+        margin-top: 3rem;
+        color: #0d6efd;
+    }
+
+    .dashboard-subtext {
+        font-size: 1.2rem;
+        color: #6c757d;
+    }
+
+</style>
+
+<div class="container mt-5">
+    <div class="text-center">
+        <h1 class="display-4 dashboard-header">Welcome to Naturub One Dashboard</h1>
+        <p class="dashboard-subtext">
+            Learn about
+            <a href="https://learn.microsoft.com/aspnet/core" target="_blank" class="text-decoration-underline text-primary">
+                building Web apps with ASP.NET Core
+            </a>.
+        </p>
+        <h4 class="mt-4 mb-4">Connection IP: @ViewData["DataSource"]</h4>
+    </div>
+
+</div>
